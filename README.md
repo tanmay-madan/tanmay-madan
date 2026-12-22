@@ -65,7 +65,29 @@ I contribute fixes to [Haystack](https://github.com/deepset-ai/haystack), deepse
 
 ### Toolkit
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,js,ts,react,nodejs,express,flask,fastapi,postgres,mysql,mongodb,linux,git,aws&perline=16" />
-
-<sub><b>Security</b> &nbsp; Kali Linux · Nmap · Burp Suite · Metasploit · Wireshark · Snort</sub><br/>
-<sub><b>ML</b> &nbsp; scikit-learn · CNNs · U-Net · NLP · Pandas · NumPy</sub>
+<table>
+  <tr>
+    <td width="22%"><sub><b>LANGUAGES</b></sub></td>
+    <td><img src="https://img.shields.io/badge/Python-0f1e3d?style=for-the-badge&logo=python&logoColor=FFD43B" height="24" /> <img src="https://img.shields.io/badge/C++-0f1e3d?style=for-the-badge&logo=cplusplus&logoColor=00a3e0" height="24" /> <img src="https://img.shields.io/badge/C-0f1e3d?style=for-the-badge&logo=c&logoColor=a8b9cc" height="24" /> <img src="https://img.shields.io/badge/JavaScript-0f1e3d?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height="24" /> <img src="https://img.shields.io/badge/TypeScript-0f1e3d?style=for-the-badge&logo=typescript&logoColor=3178C6" height="24" /> <img src="https://img.shields.io/badge/SQL-0f1e3d?style=for-the-badge&logo=mysql&logoColor=4479A1" height="24" /></td>
+  </tr>
+  <tr>
+    <td width="22%"><sub><b>AI AND ML</b></sub></td>
+    <td><img src="https://img.shields.io/badge/scikit--learn-0f1e3d?style=for-the-badge&logo=scikitlearn&logoColor=F7931E" height="24" /> <img src="https://img.shields.io/badge/Pandas-0f1e3d?style=for-the-badge&logo=pandas&logoColor=e70488" height="24" /> <img src="https://img.shields.io/badge/NumPy-0f1e3d?style=for-the-badge&logo=numpy&logoColor=4dabcf" height="24" /> <img src="https://img.shields.io/badge/Jupyter-0f1e3d?style=for-the-badge&logo=jupyter&logoColor=F37626" height="24" /> <img src="https://img.shields.io/badge/Streamlit-0f1e3d?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" height="24" /></td>
+  </tr>
+  <tr>
+    <td width="22%"><sub><b>WEB AND BACKEND</b></sub></td>
+    <td><img src="https://img.shields.io/badge/React-0f1e3d?style=for-the-badge&logo=react&logoColor=61DAFB" height="24" /> <img src="https://img.shields.io/badge/Node.js-0f1e3d?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" height="24" /> <img src="https://img.shields.io/badge/Express-0f1e3d?style=for-the-badge&logo=express&logoColor=ffffff" height="24" /> <img src="https://img.shields.io/badge/Flask-0f1e3d?style=for-the-badge&logo=flask&logoColor=ffffff" height="24" /> <img src="https://img.shields.io/badge/FastAPI-0f1e3d?style=for-the-badge&logo=fastapi&logoColor=05998B" height="24" /></td>
+  </tr>
+  <tr>
+    <td width="22%"><sub><b>DATABASES</b></sub></td>
+    <td><img src="https://img.shields.io/badge/PostgreSQL-0f1e3d?style=for-the-badge&logo=postgresql&logoColor=6fa8dc" height="24" /> <img src="https://img.shields.io/badge/MySQL-0f1e3d?style=for-the-badge&logo=mysql&logoColor=4479A1" height="24" /> <img src="https://img.shields.io/badge/MongoDB-0f1e3d?style=for-the-badge&logo=mongodb&logoColor=47A248" height="24" /> <img src="https://img.shields.io/badge/Supabase-0f1e3d?style=for-the-badge&logo=supabase&logoColor=3FCF8E" height="24" /></td>
+  </tr>
+  <tr>
+    <td width="22%"><sub><b>SECURITY</b></sub></td>
+    <td><img src="https://img.shields.io/badge/Kali_Linux-0f1e3d?style=for-the-badge&logo=kalilinux&logoColor=557C94" height="24" /> <img src="https://img.shields.io/badge/Wireshark-0f1e3d?style=for-the-badge&logo=wireshark&logoColor=1679A7" height="24" /> <img src="https://img.shields.io/badge/Burp_Suite-0f1e3d?style=for-the-badge&logo=burpsuite&logoColor=FF6633" height="24" /> <img src="https://img.shields.io/badge/Metasploit-0f1e3d?style=for-the-badge&logo=metasploit&logoColor=2596CD" height="24" /> <img src="https://img.shields.io/badge/Nmap-0f1e3d?style=for-the-badge" height="24" /> <img src="https://img.shields.io/badge/Snort-0f1e3d?style=for-the-badge" height="24" /></td>
+  </tr>
+  <tr>
+    <td width="22%"><sub><b>CLOUD AND TOOLS</b></sub></td>
+    <td><img src="https://img.shields.io/badge/Linux-0f1e3d?style=for-the-badge&logo=linux&logoColor=FCC624" height="24" /> <img src="https://img.shields.io/badge/Git-0f1e3d?style=for-the-badge&logo=git&logoColor=F05032" height="24" /> <img src="https://img.shields.io/badge/GitHub-0f1e3d?style=for-the-badge&logo=github&logoColor=ffffff" height="24" /> <img src="https://img.shields.io/badge/AWS-0f1e3d?style=for-the-badge" height="24" /> <img src="https://img.shields.io/badge/Vercel-0f1e3d?style=for-the-badge&logo=vercel&logoColor=ffffff" height="24" /></td>
+  </tr>
+</table>
