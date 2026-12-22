@@ -2,7 +2,7 @@
 
 <br/>
 
-I'm a Computer Science student (B.Tech + M.Tech) at **South Asian University, New Delhi**. I build machine learning systems for security problems, like spotting scam messages, catching network intrusions and finding forged documents, and I try to make them explainable enough that people can actually trust them.
+I'm Tanmay, a Computer Science student (B.Tech + M.Tech) at South Asian University, New Delhi, working where machine learning meets cybersecurity. I enjoy building machine learning systems for security problems, like spotting scam messages, catching network intrusions and finding forged documents, with a focus on making them clear and reliable in real-world use.
 
 Previously interned in cybersecurity at **PwC India** (Risk Consulting) and **IIT Jammu** (Ethical Hacking & Network Security).
 
@@ -59,7 +59,7 @@ Previously interned in cybersecurity at **PwC India** (Risk Consulting) and **II
 
 ### Open source
 
-I contribute fixes to [Haystack](https://github.com/deepset-ai/haystack), deepset's framework for LLM applications, and to OWASP projects including the [Cheat Sheet Series](https://github.com/OWASP/CheatSheetSeries) and [Nettacker](https://github.com/OWASP/Nettacker).
+I contributed fixes to [Haystack](https://github.com/deepset-ai/haystack), deepset's framework for LLM applications, and to OWASP projects including the [Cheat Sheet Series](https://github.com/OWASP/CheatSheetSeries) and [Nettacker](https://github.com/OWASP/Nettacker).
 
 <br/>
 
