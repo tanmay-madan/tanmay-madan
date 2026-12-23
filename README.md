@@ -2,7 +2,7 @@
 
 <br/>
 
-I'm Tanmay, a Computer Science student (B.Tech + M.Tech) at South Asian University, New Delhi, working where machine learning meets cybersecurity. I enjoy building machine learning systems for security problems, like spotting scam messages, catching network intrusions and finding forged documents, with a focus on making them clear and reliable in real-world use.
+Hi, I'm Tanmay, a Computer Science student (B.Tech + M.Tech) at South Asian University, New Delhi, working where machine learning meets cybersecurity. I enjoy building machine learning systems for security problems, like spotting scam messages, catching network intrusions and finding forged documents, with a focus on making them clear and reliable in real-world use.
 
 Previously interned in cybersecurity at **PwC India** (Risk Consulting) and **IIT Jammu** (Ethical Hacking & Network Security).
 
